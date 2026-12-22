@@ -180,7 +180,7 @@ export const ActionBar = ({ fen }: ActionBarProps) => {
           <DarkModeSwitchWrapper $mode={mode}>
             <DarkModeSwitch
               checked={mode == ThemeMode.Dark}
-              onChange={() => {}} /* We use onClick on icon wrapper instead */
+              onChange={toggleThemeMode}
               size={'0.9em'}
               sunColor={sunColor}
               moonColor={moonColor}

@@ -10,7 +10,10 @@ import {
   ChessBoardAdjustmentWrapper,
 } from './styled';
 import { DescriptionProps } from './types';
-import CountUp from 'react-countup';
+import countUpImport from 'react-countup';
+
+// Vite can return the CommonJS exports object, with the component under `default`.
+const CountUp = (countUpImport as { default?: typeof countUpImport }).default ?? countUpImport;
 
 export const Description = ({ gameId, difficulty, positionHits, gameHits }: DescriptionProps) => {
   const gameLink = `/game/${gameId}/`;

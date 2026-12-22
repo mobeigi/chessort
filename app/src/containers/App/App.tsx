@@ -28,11 +28,13 @@ import { APP_NAME, APP_TAGLINE, CHESSORT_APP_BASE_URL } from '../../constants/ap
 Modal.setAppElement('#root');
 
 // Init Google Analytics
-ReactGA.initialize(CHESSORT_GA_TRACKING_ID, {
-  gtagOptions: {
-    send_page_view: false,
-  },
-});
+if (CHESSORT_GA_TRACKING_ID) {
+  ReactGA.initialize(CHESSORT_GA_TRACKING_ID, {
+    gtagOptions: {
+      send_page_view: false,
+    },
+  });
+}
 
 const AppContainer = () => {
   const location = useLocation();
@@ -44,7 +46,9 @@ const AppContainer = () => {
 
   // Fire pageview on every route change
   useEffect(() => {
-    ReactGA.send({ hitType: 'pageview', page: location.pathname + location.search });
+    if (CHESSORT_GA_TRACKING_ID) {
+      ReactGA.send({ hitType: 'pageview', page: location.pathname + location.search });
+    }
   }, [location]);
 
   return (

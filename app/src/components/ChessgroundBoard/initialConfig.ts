@@ -1,4 +1,4 @@
-import { Config } from 'chessground/config';
+import { Config } from '@lichess-org/chessground/config';
 
 // Starting from empty board improves the initial load animation
 const emptyBoardFen = '8/8/8/8/8/8/8/8 w - - 0 1';

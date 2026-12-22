@@ -27,7 +27,7 @@ export const useLoadGame = () => {
         });
 
         setGame(game);
-      } catch (error) {
+      } catch {
         setError(true);
       } finally {
         setLoading(false);

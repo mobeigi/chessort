@@ -1,3 +1,5 @@
+import type { ThemeMode } from '../types/theme';
+
 const theme = {
   breakpoints: {
     mobile: { maxWidth: 800, maxHeight: 600 },
@@ -78,5 +80,13 @@ const theme = {
     },
   },
 };
+
+declare module 'styled-components' {
+  interface DefaultTheme {
+    breakpoints: typeof theme.breakpoints;
+    colors: (typeof theme.colors)[ThemeMode];
+    mode: ThemeMode;
+  }
+}
 
 export default theme;

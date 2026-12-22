@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, useImperativeHandle, forwardRef } from 'react';
 import { ChessgroundContainer } from './styled';
-import { Chessground } from 'chessground';
-import { Api } from 'chessground/api';
+import { Chessground } from '@lichess-org/chessground';
+import { Api } from '@lichess-org/chessground/api';
 import { ChessGroundBoardProps } from './types';
 import { initialConfig } from './initialConfig';
 

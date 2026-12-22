@@ -15,11 +15,13 @@ Written using React + Vite.
      ```
    - Populate the `.env` file with your details.
 
-2. **Install depdendencies**:
+2. **Install dependencies**:
 
-   - Install all of the required dependencies:
+   - With Node.js 26, install and enable Corepack, then install dependencies using the Yarn version pinned in `package.json`:
      ```sh
-     yarn
+     npm install --global --ignore-scripts corepack@0.37.0
+     corepack enable
+     yarn install --immutable
      ```
 
 ## Available Scripts
