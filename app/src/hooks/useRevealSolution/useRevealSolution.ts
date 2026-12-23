@@ -26,7 +26,7 @@ export const useRevealSolution = () => {
       setSolution(solution);
 
       dispatch({ type: 'REVEAL_SOLUTION' }); // also sets loading solution to false
-    } catch (error) {
+    } catch {
       setError(true);
     } finally {
       setLoading(false);

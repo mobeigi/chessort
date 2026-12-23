@@ -3,12 +3,12 @@ import { GameWrapper, ChessBoardWrapper, PanelWrapper } from './styled';
 import ChessGroundBoard from '../../components/ChessgroundBoard';
 import Panel from '../Panel';
 import { useGameContext } from '../../hooks/useGameContext';
-import { Key, Color } from 'chessground/types';
+import { Key, Color } from '@lichess-org/chessground/types';
 import useUserPreferences from '../../hooks/useUserPreferences';
 import { BoardOrientation } from '../../context/userPreferencesContext';
 import { Color as ChessJsColor } from 'chess.js';
-import { Api } from 'chessground/api';
-import { DrawShape } from 'chessground/draw';
+import { Api } from '@lichess-org/chessground/api';
+import { DrawShape } from '@lichess-org/chessground/draw';
 
 const chessJsTurnToColor = (turnColor: ChessJsColor): Color => {
   return turnColor === 'w' ? 'white' : 'black';

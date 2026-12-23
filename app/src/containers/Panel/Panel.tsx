@@ -21,7 +21,7 @@ import { MoveDetail } from '../../context/gameContext/types';
 import { useLoadGame } from '../../hooks/useLoadGame';
 import { useRevealSolution } from '../../hooks/useRevealSolution';
 import { useNavigate } from 'react-router-dom';
-import ClipLoader from 'react-spinners/ClipLoader';
+import { ClipLoader } from 'react-spinners';
 import { useTheme } from 'styled-components';
 import ActionBar from './ActionBar';
 import confetti from 'canvas-confetti';

@@ -1,5 +1,5 @@
-import { DrawShape } from 'chessground/draw';
-import { Key, Color } from 'chessground/types';
+import { DrawShape } from '@lichess-org/chessground/draw';
+import { Key, Color } from '@lichess-org/chessground/types';
 
 export interface ChessGroundBoardProps {
   fen: string;
